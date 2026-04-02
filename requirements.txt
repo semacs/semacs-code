@@ -1,0 +1,28 @@
+# Core deep learning
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# Hugging Face ecosystem
+transformers>=4.40.0
+accelerate>=0.28.0
+safetensors>=0.4.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Vector quantization
+vector_quantize_pytorch>=1.14.0
+
+# Utilities
+einops>=0.7.0
+easydict>=1.11
+pyyaml>=6.0
+tqdm>=4.65.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+sentencepiece>=0.1.99
+fire>=0.5.0
+
+# Speech self-supervised learning (speaker verification)
+s3prl>=0.4.0
